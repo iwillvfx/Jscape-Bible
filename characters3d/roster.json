@@ -4,8 +4,8 @@
   "name": "Rook",
   "role": "Mechanic, main character",
   "cm": 183,
-  "stamp": "1798151290219988300",
-  "hash": "e257cf6e5ed38cb75ca854ea17c556a99ce3bbb39d7d586b54a26195adc6ff3c",
+  "stamp": "1798175070523667800",
+  "hash": "7ec395f6c76b45b6e6e48a27bc0b728e4928df3cacb88d9d273514482676c9db",
   "moves": 26
  },
  {
@@ -13,8 +13,8 @@
   "name": "Marisol",
   "role": "Crew",
   "cm": 165,
-  "stamp": "1798169381803798300",
-  "hash": "7087d8dd534db4e962e7b5ebda7b707321e20a895c34f97aae4c026d7323f0eb",
+  "stamp": "1798175072352394600",
+  "hash": "ec467fb8f50b87c68db3332b79d074c5fd516c5b5a4a716f5dbaa963ca336cff",
   "moves": 26
  },
  {
@@ -22,8 +22,8 @@
   "name": "Captain Dane",
   "role": "Captain",
   "cm": 190,
-  "stamp": "1798167362136656700",
-  "hash": "ea5a258a07bb273b8b679f35e40e357bac999e9300dacfcde6c8ad7c6bce6bff",
+  "stamp": "1798175074297285600",
+  "hash": "d9273013d40a9c2a02ac582f47c245637dd7831a63903e16528796b65c30a9ba",
   "moves": 26
  },
  {
@@ -31,8 +31,8 @@
   "name": "Astrid",
   "role": "Pilot",
   "cm": 183,
-  "stamp": "1798169707166260300",
-  "hash": "25292271bdddce86e4538426f2d526e8bf1dd08abf0dc27531ae4271739f9077",
+  "stamp": "1798175076117304200",
+  "hash": "96f0410999d88a468588f50f7dfd6756cc186f7ea4f962435023cdf75cafda3a",
   "moves": 26
  },
  {
@@ -40,8 +40,8 @@
   "name": "Imani",
   "role": "Scientist",
   "cm": 178,
-  "stamp": "1798169806385605500",
-  "hash": "d1c47455ddc7fdad49eba0aebc3fd1bcaf824c0c38639bfca59fa8d60ab1b6cc",
+  "stamp": "1798175077879028600",
+  "hash": "57fdd2bcbab6134e77a55a5514a8cab28f43a25bda19c095db2c76c6ed01d256",
   "moves": 26
  },
  {
@@ -49,8 +49,8 @@
   "name": "Priya",
   "role": "Botanist",
   "cm": 160,
-  "stamp": "1798169469785521500",
-  "hash": "20c1578cc89db1b8dbbd1fad02b91a02172895b63d2d27469b14d622828dc36e",
+  "stamp": "1798175079891697200",
+  "hash": "e0786bb95a3ae7f05350d8265b012bf1da78f48187ff209ff527eaee4b6d43ed",
   "moves": 26
  },
  {
@@ -58,8 +58,8 @@
   "name": "Elias",
   "role": "Crew",
   "cm": 185,
-  "stamp": "1798166766839233800",
-  "hash": "5a880aa2a3c3508856200bf9c42597f37f2b7d02aae56b045b31cbc297f543f6",
+  "stamp": "1798175085117687700",
+  "hash": "b9694afe2dd6bbd401267915bf8f8112ed6621ce7338a644518dea9c0a8ac63a",
   "moves": 26
  },
  {
@@ -67,8 +67,8 @@
   "name": "Niko",
   "role": "Survived alone",
   "cm": 136,
-  "stamp": "1798166683081328800",
-  "hash": "7d81c2063b907d510f635deea4bf7d114a01f1d0d0f40a79237e5fc49296bc8b",
+  "stamp": "1798175087147657800",
+  "hash": "390bc07af00e6fdb888a258a4862c20c36b35343d99ce5a174a2fa07ac199a2a",
   "moves": 26
  },
  {
@@ -76,8 +76,8 @@
   "name": "June",
   "role": "Repairs things",
   "cm": 149,
-  "stamp": "1798169905941793900",
-  "hash": "dc4ec534ec621df66162a0b0cd8a93e25c0df794eab624fb973c7eae6302d209",
+  "stamp": "1798175089117469300",
+  "hash": "5eee0b3e0b8f9cf1ed73be9fbf98c792342ef8388d018f30f135dfa99f26550d",
   "moves": 26
  },
  {
@@ -85,8 +85,8 @@
   "name": "Mei",
   "role": "Comms tech",
   "cm": 162,
-  "stamp": "1798166862284000700",
-  "hash": "09dc3ad6e49649220ccc9121c7c6477427c605742cba28834ada7013661d81f0",
+  "stamp": "1798175091004963800",
+  "hash": "051282edb17b6e4bf097476e96e89d798e858524f9e39a3337d91ec0f5603af6",
   "moves": 26
  },
  {
@@ -94,8 +94,8 @@
   "name": "Zara",
   "role": "Spacewalker",
   "cm": 186,
-  "stamp": "1798166946552331100",
-  "hash": "76b77374ca9db086fb8a20b76469b1897c7d36041887b0a9df9d82d45def400b",
+  "stamp": "1798175092883912400",
+  "hash": "0c242025f886f2ecfb376f66ccba7f0b4370b540e04b633d2560aa6a209a6d09",
   "moves": 26
  },
  {
@@ -103,8 +103,8 @@
   "name": "Lena",
   "role": "Navigator",
   "cm": 171,
-  "stamp": "1798169547056640100",
-  "hash": "8ab18cf51b127a352f2354f8f8306035199f0a89a13390692ae90978b29838f4",
+  "stamp": "1798175094974059100",
+  "hash": "fd323801aa92869b054f79992ce2bfbe3a64c67aa2ce767248a132c30b714e95",
   "moves": 26
  },
  {
@@ -112,8 +112,8 @@
   "name": "Amara",
   "role": "Cadet",
   "cm": 167,
-  "stamp": "1798168099040373100",
-  "hash": "dbba495e2ec367d67df98ea73ae6d782117952fef524c35ca05cccdaf9aeefa8",
+  "stamp": "1798175096980066400",
+  "hash": "9703919ea1772f11db29b889966845646a4dbc9f439c387d936200c73b0c9708",
   "moves": 26
  },
  {
@@ -121,8 +121,8 @@
   "name": "Lucia",
   "role": "Quartermaster",
   "cm": 173,
-  "stamp": "1798169627141978200",
-  "hash": "07bb7b7a1ca5d798fe8f7f56b97601a84fd17d8fb8fcea3daedf5f7d34eb94b9",
+  "stamp": "1798175098860790700",
+  "hash": "f60baaab82faadf1d9a7da5817a2cd133819e5e448980fc6b9918be266041bf5",
   "moves": 26
  },
  {
@@ -130,8 +130,8 @@
   "name": "Sigrid",
   "role": "Retired engineer",
   "cm": 164,
-  "stamp": "1798169991557087200",
-  "hash": "ab682ce8769d3cc0052f9de9b3908aa6ba893d70dafa482df7ec9ddb364a9f35",
+  "stamp": "1798175100889995800",
+  "hash": "74ecc45a8d55bbefcc0e567c29dde7ce7ef0e327880e3f9df5a24476d82919d4",
   "moves": 26
  },
  {
@@ -139,8 +139,8 @@
   "name": "Sergei",
   "role": "Airlock chief",
   "cm": 188,
-  "stamp": "1798171718239659200",
-  "hash": "39a9acfe4406f23710ba17df26443e62fe9a91e646fdde068784a951bdb44704",
+  "stamp": "1798175102724095800",
+  "hash": "304a3c7d41f1643491bfb1783bcba5b5a775e966be18a44b554f9603e353b371",
   "moves": 26
  },
  {
@@ -148,8 +148,8 @@
   "name": "Raj",
   "role": "Chief engineer",
   "cm": 177,
-  "stamp": "1798169220244057700",
-  "hash": "1c2f44813e4c40bf6b975c2c29eb6aa541d1620199c2da61eabac4a8fce66eaf",
+  "stamp": "1798175104678327200",
+  "hash": "b687f6f495e2dc8bcf090da0ce7016afe17b8d822612cd49bd1e6e314924ba2a",
   "moves": 26
  },
  {
@@ -157,8 +157,8 @@
   "name": "Vesper",
   "role": "White android",
   "cm": 172,
-  "stamp": "1798170711371639700",
-  "hash": "3cfad11d2d3e36641caf9574620e43e8527ff531ffaae460a437b905e0f835ee",
+  "stamp": "1798175106693631800",
+  "hash": "b56c230676912338ab7891df359fc9e1719c8b675eb6bd86b63f0eda2acadabf",
   "moves": 26
  },
  {
@@ -166,8 +166,8 @@
   "name": "Wren",
   "role": "Android",
   "cm": 175,
-  "stamp": "1798170382165140500",
-  "hash": "7d5baabe1a0b8914234eb05dcbde63631834ee8b0c2a575a8cac7f06273a2865",
+  "stamp": "1798175108689076600",
+  "hash": "4f480103104321f7c4723fa5403875b460794af46027b50a016869b92cb5c15c",
   "moves": 26
  },
  {
@@ -175,8 +175,8 @@
   "name": "Orin",
   "role": "Half robotic face",
   "cm": 212,
-  "stamp": "1798170482136799500",
-  "hash": "9afa998b84539ddda5b2d729f88beb112a18c09aa0d403ae4ea33420d16a9d0c",
+  "stamp": "1798175110442722800",
+  "hash": "11f3698a9ebd844e40081e335e31bd79fda0e15585473284ff53b73acb0c2878",
   "moves": 26
  },
  {
@@ -184,8 +184,8 @@
   "name": "Steward",
   "role": "Robot",
   "cm": 180,
-  "stamp": "1798172823302654600",
-  "hash": "123acd3c379c6300db2fd43517d0374659130c66197d77cf03a26f75c7dccbc6",
+  "stamp": "1798175112698330400",
+  "hash": "79a56afd2020c422993bcba6d7c36001ad6458504ee39f4b2532e501d92fdf9f",
   "moves": 26
  },
  {
@@ -193,8 +193,8 @@
   "name": "Tally",
   "role": "Stores robot",
   "cm": 205,
-  "stamp": "1798172881024904300",
-  "hash": "da5e32d3e8d92a91733902493082b754df19b45150a11a7c2a3578143a255801",
+  "stamp": "1798175114658522700",
+  "hash": "d242171a4e0da5fa8e1450ac706bd71d942a367c5d97c6d0c6a588af9dd84c9b",
   "moves": 26
  },
  {
@@ -202,8 +202,8 @@
   "name": "Bruno",
   "role": "Welder robot",
   "cm": 215,
-  "stamp": "1798172979643297800",
-  "hash": "1c152fdd7c29244429807b1aac185f1c5fd313901848dc15260697274202bde4",
+  "stamp": "1798175116301636900",
+  "hash": "c6596230add8c034aeb6a260c8cbadf3f0357f273e4b930eeb4aee17f159539a",
   "moves": 26
  },
  {
@@ -211,8 +211,8 @@
   "name": "Atlas",
   "role": "Lifter robot",
   "cm": 200,
-  "stamp": "1798173062345392200",
-  "hash": "25e12ed33a1cc1860038e8c5abf0c716b456abf2f76d0e19ce517bf68084ea7b",
+  "stamp": "1798175118212367500",
+  "hash": "e8b882c4cdf73b0527b49b1663885c8f96b2949d6a4d5eb4c488b6956fdb10bc",
   "moves": 26
  },
  {
@@ -238,8 +238,8 @@
   "name": "Dr. Rahimi",
   "role": "Ship's doctor",
   "cm": 157,
-  "stamp": "1798174255979540600",
-  "hash": "705a059f39043cc249994d13e4339192f8b366208c191244211f345bd30c2a91",
+  "stamp": "1798175081747387800",
+  "hash": "bc0b16cd2f3d9a604150e34a634abe82467aefbde9403a46a24283b93283faa0",
   "moves": 26
  },
  {
@@ -247,8 +247,8 @@
   "name": "Kenji",
   "role": "Security",
   "cm": 163,
-  "stamp": "1798175043741948000",
-  "hash": "5048ddf6d9c15154690fa84c331bac424dac7e1ba690259bf9c786057d26215e",
+  "stamp": "1798175083323692100",
+  "hash": "19bd219e346da5bf8ee25c8a30142e62755c0578b49662e49b803a97c6580ea5",
   "moves": 26
  }
 ]
