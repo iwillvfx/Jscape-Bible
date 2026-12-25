@@ -20,7 +20,19 @@ details details{margin-left:12px}
 /* Will, 25 Dec 2026: the approved pictures with the names under them, beside the 3D model */
 #roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-height:clamp(420px,72vh,820px);overflow:auto;align-content:start}
 #roster button{padding:0;overflow:hidden;display:flex;flex-direction:column;font-size:14px}
-#roster img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;object-position:center;background:#2b323b}
+#roster img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#2b323b}
 #roster b{padding:9px 4px;font-weight:600;text-align:center}
 #roster button[aria-pressed=true]{outline:3px solid #fdb170;outline-offset:-3px}
 @media(max-width:800px){#roster{max-height:60vh}}
+
+/* Double-click the 3D view: full screen with every movement as a button, Esc goes back */
+.viewer{position:relative}.viewer .moves{display:none}
+.viewer.big{position:fixed;inset:0;z-index:50;background:#1c242c}
+.viewer.big .viewport{height:100%;border-radius:0}
+.viewer.big .controls{position:absolute;left:16px;bottom:14px;margin:0;z-index:2}.viewer.big #motion{display:none}
+.viewer.big .moves{position:absolute;right:16px;top:16px;bottom:16px;width:220px;overflow:auto;display:flex;flex-direction:column;gap:6px;z-index:2}
+.moves button{flex:none;text-align:left;padding:8px 12px;font-size:14px;background:#1d292ae6}
+.moves button[aria-pressed=true]{background:#fdb170;color:#101718}
+.viewer .hint{position:absolute;left:14px;top:12px;font-size:13px;color:#c5d4d0;pointer-events:none;z-index:1;text-shadow:0 1px 3px #000}
+body:has(.viewer.big){overflow:hidden}
+@media(max-width:800px){.viewer.big .moves{top:auto;bottom:70px;left:12px;right:12px;width:auto;flex-direction:row}}

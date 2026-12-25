@@ -39,6 +39,17 @@ class Soft {
 const q = {};
 let live,request=0,paused=quiet,visible=false,prev=0,elapsed=0;
 const motion=$('#motion'), pause=$('#pause');
+/* Double-click: big view with all movements (Will, 25 Dec 2026). Esc, or double-click again, goes back. */
+const box=canvas.closest('.viewport').parentElement, bar=document.createElement('div'), hint=document.createElement('div');
+box.classList.add('viewer');bar.className='moves';hint.className='hint';box.append(bar,hint);
+const isBig=()=>box.classList.contains('big');
+function words(){hint.textContent=isBig()?'Drag turns \u00b7 middle mouse moves \u00b7 wheel zooms \u00b7 Esc goes back':'Double-click for full screen'}
+function big(on){if(on===isBig())return;box.classList.toggle('big',on);words();if(on)box.requestFullscreen?.().catch(()=>{});else if(document.fullscreenElement)document.exitFullscreen()}
+canvas.addEventListener('dblclick',()=>big(!isBig()));
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)big(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isBig())big(false)});
+function mark(){for(const b of bar.children)b.setAttribute('aria-pressed',b.textContent===motion.value)}
+words();
 function reset(){
  if(!live)return;
  const h=live.height, y=live.base+h*.51, d=h*2.45*Math.max(1,.88/cam.aspect);
@@ -59,7 +70,7 @@ function play(){
 }
 function label(){pause.textContent=paused?'Play':'Pause'}
 pause.onclick=()=>{paused=!paused;label()};
-motion.onchange=()=>{paused=false;label();play()};
+motion.onchange=()=>{paused=false;label();play();mark()};
 $('#reset').onclick=reset;
 export async function select(person){
  const ticket=++request;
@@ -77,6 +88,7 @@ export async function select(person){
  S.add(g.scene);
  motion.replaceChildren(...Object.keys(acts).map(n=>new Option(n,n)));
  if(acts.Idle)motion.value='Idle';
+ bar.replaceChildren(...Object.keys(acts).map(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{motion.value=n;motion.onchange()};return b}));mark();
  reset();label();play();
 }
 function frame(t){
