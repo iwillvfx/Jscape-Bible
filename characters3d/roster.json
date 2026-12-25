@@ -1,0 +1,245 @@
+[
+ {
+  "id": "HERO",
+  "name": "Rook",
+  "role": "Mechanic, main character",
+  "cm": 183,
+  "stamp": "1798151290219988300",
+  "hash": "e257cf6e5ed38cb75ca854ea17c556a99ce3bbb39d7d586b54a26195adc6ff3c",
+  "moves": 26
+ },
+ {
+  "id": "MARISOL",
+  "name": "Marisol",
+  "role": "Crew",
+  "cm": 165,
+  "stamp": "1798169381803798300",
+  "hash": "7087d8dd534db4e962e7b5ebda7b707321e20a895c34f97aae4c026d7323f0eb",
+  "moves": 26
+ },
+ {
+  "id": "DANE",
+  "name": "Captain Dane",
+  "role": "Captain",
+  "cm": 190,
+  "stamp": "1798167362136656700",
+  "hash": "ea5a258a07bb273b8b679f35e40e357bac999e9300dacfcde6c8ad7c6bce6bff",
+  "moves": 26
+ },
+ {
+  "id": "ASTRID",
+  "name": "Astrid",
+  "role": "Pilot",
+  "cm": 183,
+  "stamp": "1798169707166260300",
+  "hash": "25292271bdddce86e4538426f2d526e8bf1dd08abf0dc27531ae4271739f9077",
+  "moves": 26
+ },
+ {
+  "id": "IMANI",
+  "name": "Imani",
+  "role": "Scientist",
+  "cm": 178,
+  "stamp": "1798169806385605500",
+  "hash": "d1c47455ddc7fdad49eba0aebc3fd1bcaf824c0c38639bfca59fa8d60ab1b6cc",
+  "moves": 26
+ },
+ {
+  "id": "PRIYA",
+  "name": "Priya",
+  "role": "Botanist",
+  "cm": 160,
+  "stamp": "1798169469785521500",
+  "hash": "20c1578cc89db1b8dbbd1fad02b91a02172895b63d2d27469b14d622828dc36e",
+  "moves": 26
+ },
+ {
+  "id": "ELIAS",
+  "name": "Elias",
+  "role": "Crew",
+  "cm": 185,
+  "stamp": "1798166766839233800",
+  "hash": "5a880aa2a3c3508856200bf9c42597f37f2b7d02aae56b045b31cbc297f543f6",
+  "moves": 26
+ },
+ {
+  "id": "NIKO",
+  "name": "Niko",
+  "role": "Survived alone",
+  "cm": 136,
+  "stamp": "1798166683081328800",
+  "hash": "7d81c2063b907d510f635deea4bf7d114a01f1d0d0f40a79237e5fc49296bc8b",
+  "moves": 26
+ },
+ {
+  "id": "JUNE",
+  "name": "June",
+  "role": "Repairs things",
+  "cm": 149,
+  "stamp": "1798169905941793900",
+  "hash": "dc4ec534ec621df66162a0b0cd8a93e25c0df794eab624fb973c7eae6302d209",
+  "moves": 26
+ },
+ {
+  "id": "MEI",
+  "name": "Mei",
+  "role": "Comms tech",
+  "cm": 162,
+  "stamp": "1798166862284000700",
+  "hash": "09dc3ad6e49649220ccc9121c7c6477427c605742cba28834ada7013661d81f0",
+  "moves": 26
+ },
+ {
+  "id": "ZARA",
+  "name": "Zara",
+  "role": "Spacewalker",
+  "cm": 186,
+  "stamp": "1798166946552331100",
+  "hash": "76b77374ca9db086fb8a20b76469b1897c7d36041887b0a9df9d82d45def400b",
+  "moves": 26
+ },
+ {
+  "id": "LENA",
+  "name": "Lena",
+  "role": "Navigator",
+  "cm": 171,
+  "stamp": "1798169547056640100",
+  "hash": "8ab18cf51b127a352f2354f8f8306035199f0a89a13390692ae90978b29838f4",
+  "moves": 26
+ },
+ {
+  "id": "AMARA",
+  "name": "Amara",
+  "role": "Cadet",
+  "cm": 167,
+  "stamp": "1798168099040373100",
+  "hash": "dbba495e2ec367d67df98ea73ae6d782117952fef524c35ca05cccdaf9aeefa8",
+  "moves": 26
+ },
+ {
+  "id": "LUCIA",
+  "name": "Lucia",
+  "role": "Quartermaster",
+  "cm": 173,
+  "stamp": "1798169627141978200",
+  "hash": "07bb7b7a1ca5d798fe8f7f56b97601a84fd17d8fb8fcea3daedf5f7d34eb94b9",
+  "moves": 26
+ },
+ {
+  "id": "SIGRID",
+  "name": "Sigrid",
+  "role": "Retired engineer",
+  "cm": 164,
+  "stamp": "1798169991557087200",
+  "hash": "ab682ce8769d3cc0052f9de9b3908aa6ba893d70dafa482df7ec9ddb364a9f35",
+  "moves": 26
+ },
+ {
+  "id": "SERGEI",
+  "name": "Sergei",
+  "role": "Airlock chief",
+  "cm": 188,
+  "stamp": "1798171718239659200",
+  "hash": "39a9acfe4406f23710ba17df26443e62fe9a91e646fdde068784a951bdb44704",
+  "moves": 26
+ },
+ {
+  "id": "RAJ",
+  "name": "Raj",
+  "role": "Chief engineer",
+  "cm": 177,
+  "stamp": "1798169220244057700",
+  "hash": "1c2f44813e4c40bf6b975c2c29eb6aa541d1620199c2da61eabac4a8fce66eaf",
+  "moves": 26
+ },
+ {
+  "id": "VESPER",
+  "name": "Vesper",
+  "role": "White android",
+  "cm": 172,
+  "stamp": "1798170711371639700",
+  "hash": "3cfad11d2d3e36641caf9574620e43e8527ff531ffaae460a437b905e0f835ee",
+  "moves": 26
+ },
+ {
+  "id": "WREN",
+  "name": "Wren",
+  "role": "Android",
+  "cm": 175,
+  "stamp": "1798170382165140500",
+  "hash": "7d5baabe1a0b8914234eb05dcbde63631834ee8b0c2a575a8cac7f06273a2865",
+  "moves": 26
+ },
+ {
+  "id": "ORIN",
+  "name": "Orin",
+  "role": "Half robotic face",
+  "cm": 212,
+  "stamp": "1798170482136799500",
+  "hash": "9afa998b84539ddda5b2d729f88beb112a18c09aa0d403ae4ea33420d16a9d0c",
+  "moves": 26
+ },
+ {
+  "id": "STEWARD",
+  "name": "Steward",
+  "role": "Robot",
+  "cm": 180,
+  "stamp": "1798172823302654600",
+  "hash": "123acd3c379c6300db2fd43517d0374659130c66197d77cf03a26f75c7dccbc6",
+  "moves": 26
+ },
+ {
+  "id": "TALLY",
+  "name": "Tally",
+  "role": "Stores robot",
+  "cm": 205,
+  "stamp": "1798172881024904300",
+  "hash": "da5e32d3e8d92a91733902493082b754df19b45150a11a7c2a3578143a255801",
+  "moves": 26
+ },
+ {
+  "id": "BRUNO",
+  "name": "Bruno",
+  "role": "Welder robot",
+  "cm": 215,
+  "stamp": "1798172979643297800",
+  "hash": "1c152fdd7c29244429807b1aac185f1c5fd313901848dc15260697274202bde4",
+  "moves": 26
+ },
+ {
+  "id": "ATLAS",
+  "name": "Atlas",
+  "role": "Lifter robot",
+  "cm": 200,
+  "stamp": "1798173062345392200",
+  "hash": "25e12ed33a1cc1860038e8c5abf0c716b456abf2f76d0e19ce517bf68084ea7b",
+  "moves": 26
+ },
+ {
+  "id": "BOLT",
+  "name": "Bolt",
+  "role": "Cargo robot",
+  "cm": 150,
+  "stamp": "1798172615138605200",
+  "hash": "1555586afa8d44f28b143132357bd5d2b7f1769b2309d1a95bd5a795f33db260",
+  "moves": 3
+ },
+ {
+  "id": "PIP",
+  "name": "Pip",
+  "role": "Drone",
+  "cm": 45,
+  "stamp": "1798173341165718100",
+  "hash": "c4e46880d5c095f06ef81fbaea654a37079e402514f58965dc94731687ce3e52",
+  "moves": 3
+ },
+ {
+  "id": "RAHIMI",
+  "name": "Dr. Rahimi",
+  "role": "Ship's doctor",
+  "cm": 157,
+  "stamp": "1798174255979540600",
+  "hash": "705a059f39043cc249994d13e4339192f8b366208c191244211f345bd30c2a91",
+  "moves": 26
+ }
+]
