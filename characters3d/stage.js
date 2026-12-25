@@ -5,6 +5,7 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const R = new T.WebGLRenderer({ canvas, antialias: true, powerPreference: 'default' }); R.setPixelRatio(Math.min(devicePixelRatio, 1.75)); R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap; R.toneMapping = T.NoToneMapping;
 const S = new T.Scene(); S.background = new T.Color('#2b323b'); S.fog = new T.Fog('#2b323b', 12, 30);
 const cam = new T.PerspectiveCamera(28, 1, .05, 80), orb = new OrbitControls(cam, canvas); orb.enableDamping = true; orb.dampingFactor = .09; orb.minDistance = .5; orb.maxDistance = 16; orb.maxPolarAngle = 1.62; orb.autoRotateSpeed = 1.6;
+orb.mouseButtons = { LEFT: T.MOUSE.ROTATE, MIDDLE: T.MOUSE.PAN, RIGHT: T.MOUSE.PAN }; orb.zoomToCursor = true; orb.maxPolarAngle = 3; canvas.addEventListener('mousedown', e => { if (e.button === 1) e.preventDefault(); }); // Will, 25 Dec 2026: middle mouse button pans
 S.add(new T.HemisphereLight('#e9f1fb', '#8f897f', 2.75));
 const key = new T.DirectionalLight('#fff0dc', 1.95); key.position.set(-2.6, 4.4, 4.2); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, { left: -1.8, right: 1.8, top: 2.6, bottom: -1.2, near: .5, far: 13 }); key.shadow.bias = -.0004; key.shadow.normalBias = .018; key.shadow.radius = 4; S.add(key, key.target);
 const rim = new T.DirectionalLight('#a9cdf2', 1.15); rim.position.set(3, 3.2, -4); S.add(rim);
@@ -41,7 +42,7 @@ const motion=$('#motion'), pause=$('#pause');
 function reset(){
  if(!live)return;
  const h=live.height, y=live.base+h*.51, d=h*2.45*Math.max(1,.88/cam.aspect);
- orb.target.set(0,y,0);cam.position.set(.19*d,y+.07*h,d);orb.minDistance=h*.15;orb.maxDistance=6*d;orb.update();
+ orb.target.set(0,y,0);cam.position.set(.19*d,y+.07*h,d);orb.minDistance=h*.06;orb.maxDistance=6*d;orb.update();
 }
 function resize(){
  const w=canvas.clientWidth,h=canvas.clientHeight;

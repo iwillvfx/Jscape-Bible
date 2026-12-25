@@ -42,7 +42,7 @@ el('start').onclick=()=>current&&display();
 fetch('characters3d/roster.json',{cache:'no-store'}).then(r=>r.json()).then(list=>{
  el('count').textContent=list.length+' finished models';
  for(const m of list){
-  const b=document.createElement('button');b.textContent=m.name;b.dataset.id=m.id;b.onclick=()=>pick(m);el('roster').append(b);
+  const b=document.createElement('button');b.innerHTML='<img loading="lazy" alt=""><b></b>';b.firstChild.src='gallery/GF_'+m.id+'.jpg';b.firstChild.alt=m.name+', approved picture';b.firstChild.onerror=e=>e.target.remove();b.lastChild.textContent=m.name;b.dataset.id=m.id;b.onclick=()=>pick(m);el('roster').append(b);
  }
  const waiting=['KENJI','RAHIMI'].filter(id=>!list.some(x=>x.id===id)).map(id=>id==='KENJI'?'Kenji':'Dr. Rahimi');
  el('pending').textContent=waiting.length?'In progress · '+waiting.join(', '):'';

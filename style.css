@@ -16,3 +16,11 @@ button[aria-pressed=true]{background:#fdb170;color:#101718}
 details details{margin-left:12px}
 @media(max-width:800px){.stage,.screens{grid-template-columns:1fr}.viewport{height:52vh}#roster{max-height:196px;overflow:auto}#motion{max-width:46%}header,nav{gap:8px;font-size:12px}.controls>*{font-size:14px;padding:9px}}
 .screens,.capture,.capture img,.stage,.cast,.viewport{min-width:0;max-width:100%}.capture{overflow:hidden}dialog{overflow-x:hidden}dialog img{max-width:100%}
+
+/* Will, 25 Dec 2026: the approved pictures with the names under them, beside the 3D model */
+#roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-height:clamp(420px,72vh,820px);overflow:auto;align-content:start}
+#roster button{padding:0;overflow:hidden;display:flex;flex-direction:column;font-size:14px}
+#roster img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;object-position:center;background:#2b323b}
+#roster b{padding:9px 4px;font-weight:600;text-align:center}
+#roster button[aria-pressed=true]{outline:3px solid #fdb170;outline-offset:-3px}
+@media(max-width:800px){#roster{max-height:60vh}}
